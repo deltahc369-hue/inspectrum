@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inspectrum — DevTools Mobile</title>
+  <link rel="stylesheet" href="inspector.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <header class="topbar" id="topbar">
+      <div class="brand" id="brand" title="Inspectrum">
+        <span class="brand-mark" id="brandMark"></span>
+        <span class="brand-text">
+          <strong>Inspectrum</strong>
+          <small>DevTools Mobile</small>
+        </span>
+      </div>
+
+      <button class="target-picker" id="targetPicker" type="button" title="Pilih target inspeksi">
+        <span class="status-dot" id="connDot"></span>
+        <span class="target-copy">
+          <span class="target-title" id="targetTitle">Pilih target</span>
+          <span class="target-url" id="targetUrl">Tab lokal atau perangkat Android</span>
+        </span>
+        <span class="chevron" id="targetChev"></span>
+      </button>
+
+      <div class="top-actions">
+        <button class="icon-btn" id="btnBack" type="button" title="Kembali" aria-label="Kembali"></button>
+        <button class="icon-btn" id="btnForward" type="button" title="Maju" aria-label="Maju"></button>
+        <button class="icon-btn" id="btnReload" type="button" title="Reload halaman" aria-label="Reload"></button>
+        <span class="top-sep"></span>
+        <button class="icon-btn" id="btnInspect" type="button" title="Pilih elemen (Ctrl+Shift+C)" aria-label="Pilih elemen"></button>
+        <button class="icon-btn" id="btnShot" type="button" title="Screenshot" aria-label="Screenshot"></button>
+        <button class="icon-btn" id="btnDisconnect" type="button" title="Putuskan sesi" aria-label="Putuskan"></button>
+        <button class="icon-btn" id="btnSettings" type="button" title="Pengaturan" aria-label="Pengaturan"></button>
+      </div>
+    </header>
+
+    <div class="pause-banner hidden" id="pauseBanner">
+      <span class="pause-dot"></span>
+      <span class="pause-text" id="pauseText">Halaman dijeda oleh debugger</span>
+      <button class="btn btn-small btn-danger" id="btnResume" type="button">Lanjutkan</button>
+    </div>
+
+    <nav class="tabbar hidden" id="tabbar" aria-label="Panel inspeksi"></nav>
+
+    <main class="main" id="main">
+      <section class="connections-view" id="connectionsView" aria-label="Pilih target"></section>
+      <section class="panels" id="panelHost" aria-label="Panel inspector"></section>
+    </main>
+
+    <footer class="statusbar" id="statusbar">
+      <span class="status-item" id="statusLeft">Siap</span>
+      <span class="status-spacer"></span>
+      <span class="status-item status-mid" id="statusMid"></span>
+      <span class="status-item status-right" id="statusRight">v1.0.0</span>
+    </footer>
+  </div>
+
+  <div id="modalHost"></div>
+  <div id="toastHost" class="toast-host"></div>
+
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>

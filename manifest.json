@@ -1,0 +1,53 @@
+{
+  "manifest_version": 3,
+  "name": "Inspectrum — DevTools Mobile",
+  "short_name": "Inspectrum",
+  "version": "1.0.0",
+  "description": "Inspeksi Chrome Android dan tab desktop seperti Chrome DevTools: Elements, Console, Network, Sources, Application, screencast, dan emulasi perangkat.",
+  "minimum_chrome_version": "114",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "Inspectrum",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "debugger",
+    "tabs",
+    "activeTab",
+    "storage",
+    "downloads",
+    "contextMenus"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: http: https:; connect-src 'self' http: https: ws: wss:;"
+  },
+  "options_ui": {
+    "page": "inspector.html#settings",
+    "open_in_tab": true
+  },
+  "commands": {
+    "open-inspector": {
+      "suggested_key": {
+        "default": "Alt+Shift+A"
+      },
+      "description": "Buka Inspectrum untuk tab aktif"
+    }
+  }
+}

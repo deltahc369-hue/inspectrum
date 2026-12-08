@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inspectrum</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup">
+    <header class="popup-head">
+      <span class="brand-mark" id="brandMark"></span>
+      <div class="brand-copy">
+        <strong>Inspectrum</strong>
+        <small>DevTools Mobile</small>
+      </div>
+      <button class="icon-btn" id="btnSettings" type="button" title="Pengaturan" aria-label="Pengaturan"></button>
+    </header>
+
+    <section class="quick">
+      <button class="quick-btn primary" id="btnInspectActive" type="button">
+        <span class="quick-icon" id="inspectIcon"></span>
+        <span class="quick-copy">
+          <strong>Inspeksi tab aktif</strong>
+          <small id="activeTabLabel">Mendeteksi tab…</small>
+        </span>
+        <span class="quick-chevron" id="activeChevron"></span>
+      </button>
+      <button class="quick-btn" id="btnOpenInspector" type="button">
+        <span class="quick-icon" id="openIcon"></span>
+        <span class="quick-copy">
+          <strong>Buka Inspectrum</strong>
+          <small>Pilih tab lokal atau perangkat Android</small>
+        </span>
+        <span class="quick-chevron" id="openChevron"></span>
+      </button>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <span id="tabsTitle">Tab yang dapat diinspeksi</span>
+        <span class="spacer"></span>
+        <button class="icon-btn small" id="btnRefresh" type="button" title="Muat ulang" aria-label="Muat ulang"></button>
+      </div>
+      <div class="tab-list" id="tabList">
+        <div class="empty">Memuat tab…</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <span id="androidTitle">Chrome di Android</span>
+        <span class="spacer"></span>
+        <span class="pill" id="bridgePill"><span class="status-dot" id="bridgeDot"></span><span id="bridgeText">memeriksa…</span></span>
+      </div>
+      <div class="android-box" id="androidBox">
+        <div class="hint">Menghubungi bridge lokal…</div>
+      </div>
+    </section>
+
+    <footer class="popup-foot">
+      <span class="muted small" id="version">v1.0.0</span>
+      <span class="spacer"></span>
+      <a href="#" id="linkGuide">Panduan Android</a>
+      <a href="#" id="linkReadme">README</a>
+    </footer>
+  </div>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inspectrum</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 22px 18px 36px;
+      background: #17181b;
+      color: #e6e8ec;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.55;
+    }
+    h1 { font-size: 24px; margin: 4px 0 6px; letter-spacing: -.4px; }
+    h2 { font-size: 13px; margin: 26px 0 8px; color: #9aa0aa; text-transform: uppercase; letter-spacing: .8px; }
+    p { margin: 0 0 12px; color: #b9bec8; font-size: 14px; }
+    .accent { color: #4c8dff; }
+    .card {
+      background: #202226;
+      border: 1px solid #30343b;
+      border-radius: 12px;
+      padding: 14px;
+      margin: 12px 0;
+    }
+    ol { margin: 0; padding-left: 20px; color: #c7cbd4; font-size: 14px; }
+    li { margin: 7px 0; }
+    code {
+      background: #2a2d33;
+      border-radius: 5px;
+      padding: 1px 6px;
+      font-family: ui-monospace, Menlo, Consolas, monospace;
+      font-size: 12px;
+      color: #d7e3ff;
+    }
+    .links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .links a {
+      display: inline-block;
+      color: #fff;
+      background: #2f6fed;
+      text-decoration: none;
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .links a.secondary { background: #2a2d33; color: #d7dae0; }
+    .note {
+      margin-top: 22px;
+      padding: 12px;
+      border-left: 3px solid #4c8dff;
+      background: #1d2026;
+      color: #9aa0aa;
+      font-size: 12px;
+      border-radius: 0 8px 8px 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>Inspect <span class="accent">Browser</span></h1>
+  <p>Peramban ringan dengan alat inspeksi bawaan. Tidak perlu PC untuk melihat DOM, console, network, dan storage halaman.</p>
+
+  <div class="card">
+    <h2 style="margin-top:0">Cara pakai</h2>
+    <ol>
+      <li>Ketik alamat situs di kolom URL, lalu tekan <code>GO</code>.</li>
+      <li>Tekan tombol <code>INSPECT</code> untuk membuka panel.</li>
+      <li>Pilih tab <b>DOM</b>, <b>Console</b>, <b>Network</b>, atau <b>Storage</b>.</li>
+      <li>Di tab <b>DOM</b>, cari tag, selector, atau teks lewat kolom pencarian, lalu pilih hasilnya.</li>
+      <li>Tekan <code>INSPECT</code> sekali lagi, lalu ketuk elemen di halaman untuk melihat detailnya.</li>
+      <li>Tekan tombol <code>⛶</code> di panel inspeksi untuk mode layar penuh.</li>
+    </ol>
+  </div>
+
+  <h2>Mulai cepat</h2>
+  <div class="links">
+    <a href="https://www.google.com">Google</a>
+    <a class="secondary" href="https://example.com">example.com</a>
+    <a class="secondary" href="https://developer.mozilla.org">MDN</a>
+  </div>
+
+  <div class="note">
+    Ingin DevTools lengkap seperti Chrome PC? Aktifkan USB debugging, hubungkan HP ke komputer,
+    lalu buka <code>chrome://inspect</code> di Chrome desktop. WebView aplikasi ini sudah mengizinkan debugging.
+  </div>
+</body>
+</html>
